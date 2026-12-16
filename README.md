@@ -44,7 +44,7 @@ Publish from the `main` branch, folder `/` (root). The included `.nojekyll` file
 ## Before App Store Connect submission
 
 - Confirm that the deployed Support URL, Privacy Policy URL, and privacy-choices anchor are publicly reachable over HTTPS.
-- Confirm that `feedback@momegif.app` is a monitored mailbox that can receive and send mail. GitHub Pages does not provide email hosting.
+- Confirm that `sunadrian@foxmail.com` is a monitored mailbox that can receive and send mail. GitHub Pages does not provide email hosting.
 - Add the public App Store link to the availability card on the marketing home page only after the listing is approved.
 - A custom domain requires DNS configuration and a `CNAME` file; do not add `CNAME` until the domain is ready.
 
