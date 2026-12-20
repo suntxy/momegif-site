@@ -15,6 +15,7 @@ Official English (U.S.) marketing and support website for MomeGif, built as a se
 ```text
 .
 ├── .nojekyll
+├── app-ads.txt
 ├── index.html
 ├── marketing.css
 ├── privacy.html
@@ -36,6 +37,20 @@ python3 -m http.server 8080
 ```
 
 Then open `http://localhost:8080/`.
+
+## App-ads.txt (AdMob app verification)
+
+`app-ads.txt` at the repository root is published at:
+
+`https://suntxy.github.io/momegif-site/app-ads.txt`
+
+It contains the single authorized digital advertising seller record supplied in the AdMob app-verification setup instructions for MomeGif's publisher account `pub-8768956887630455`:
+
+```text
+google.com, pub-8768956887630455, DIRECT, f08c47fec0942fa0
+```
+
+The account-domain root file `https://suntxy.github.io/app-ads.txt` already contains the same record. Both URLs are public over HTTPS with no login or redirect. AdMob crawls developer websites from the App Store listing (currently the marketing URL above); allow at least 24 hours and then confirm the app-ads.txt status in AdMob.
 
 ## GitHub Pages
 
